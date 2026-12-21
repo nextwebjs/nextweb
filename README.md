@@ -46,4 +46,6 @@ Follow the printed instructions and `apply` then visit the printed URL.
 
 To read the documentation and learn more about Nextweb visit https://www.nextwebjs.com
 
+See [examples](examples/) for small demo apps packaged and run with Nextweb.
+
 (c) 2026 NULLIVEX LLC. ALL RIGHTS RESERVED.
