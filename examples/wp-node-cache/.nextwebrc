@@ -1,0 +1,21 @@
+{
+  "type": "application",
+  "distribution": "internal",
+  "runtime": "node",
+  "site": {
+    "entry": "app.js",
+    "verify": {
+      "path": "/healthz",
+      "statusCode": 200,
+      "marker": "ok"
+    }
+  },
+  "validate": {
+    "endpoints": [
+      {
+        "path": "/",
+        "status": 200
+      }
+    ]
+  }
+}
