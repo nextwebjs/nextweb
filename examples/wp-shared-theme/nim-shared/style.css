@@ -1,0 +1,8 @@
+/*
+Theme Name: Nim Shared
+Description: One theme served by two separate WordPress sites.
+Version: 1.0
+*/
+body { font-family: sans-serif; max-width: 42rem; margin: 2rem auto; }
+header { background: #823; color: white; padding: 1rem; }
+/* theme-version: 5 */
