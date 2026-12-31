@@ -1,0 +1,10 @@
+{
+  "domain": "scratch.example.local",
+  "template": "wordpress",
+  "runtime": "php8.3",
+  "staticFiles": true,
+  "ssl": {
+    "enabled": true
+  },
+  "dbName": "wp_wpscratch"
+}
