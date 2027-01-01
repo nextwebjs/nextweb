@@ -16,6 +16,7 @@ Small apps with no npm packages and WordPress setups, run with [Nextweb](https:/
 | [wiki](wiki/) | A packaged Node Markdown wiki with wiki links that point to an edit form when a page is missing. |
 | [wp-debug](wp-debug/) | WordPress debug logging configured through `wp-config-local.php`, with the log kept outside the web root. |
 | [shortener](shortener/) | A packaged Node URL shortener that keeps links and hit counts across reloads and app crashes. |
+| [wp-package-upgrade](wp-package-upgrade/) | Upgrading the WordPress package while a site is live, comparing the existing site with a newly deployed one. |
 
 ## Common notes
 
